@@ -11,3 +11,5 @@ The application then connects to a web service XML
 returns the current weather and shows on a video in a "readable" this information.
 
 <h3>Wiki:</h3>
+
+https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-stiek95/wiki
