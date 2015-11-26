@@ -8,6 +8,6 @@ This project is a Java application using the
 XPath technology derived from the service of google geocoding information let /
 long of an address entered by a user.
 The application then connects to a web service XML
-returns the current weather and mostrana video in a "readable" this information.
+returns the current weather and shows on a video in a "readable" this information.
 
 <h3>Wiki:</h3>
